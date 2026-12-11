@@ -23,6 +23,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Service","name":"Plyonka bilan qoplash","serviceType":"Toshkentda avtomobilni himoya plyonkasi bilan qoplash","url":"https://autozero.uz/uz/okleyka-plenkoy/","areaServed":"Toshkent","provider":{"@type":"AutoRepair","name":"Auto Zero","url":"https://autozero.uz/","telephone":"+998903977474","image":"https://autozero.uz/img/z1.jpg","address":{"@type":"PostalAddress","streetAddress":"ул. Арнасай, 4А","addressLocality":"Ташкент","addressRegion":"Чиланзарский район","addressCountry":"UZ"}},"offers":{"@type":"AggregateOffer","priceCurrency":"UZS","lowPrice":1800000,"offerCount":3}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Bosh sahifa","item":"https://autozero.uz/uz/"},{"@type":"ListItem","position":2,"name":"Plyonka bilan qoplash","item":"https://autozero.uz/uz/okleyka-plenkoy/"}]}]</script>
 <link rel="preload" href="/_assets/fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115022446', 'ym');
+
+    ym(115022446, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115022446" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 <style>
 @font-face{font-family:Manrope;font-style:normal;font-weight:400 700;font-display:swap;src:url(/_assets/fonts/manrope-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Manrope;font-style:normal;font-weight:400 700;font-display:swap;src:url(/_assets/fonts/manrope-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -554,12 +567,12 @@ var ci=document.getElementById('calcItems');if(ci)new MutationObserver(watch).ob
 (function(){var E='https://sitepanel.sitepanel-kz.workers.dev/hit',S='uz-auto-zero',SRC='';
 try{var q=new URLSearchParams(location.search),u=q.get('utm_source'),r=document.referrer?new URL(document.referrer).hostname:'';
 if(u)sessionStorage.setItem('src',u);else if(r&&r!==location.hostname&&!sessionStorage.getItem('src'))sessionStorage.setItem('src',r);SRC=sessionStorage.getItem('src')||''}catch(e){}
-function hit(k){try{var sel=[].slice.call(document.querySelectorAll('.opt input:checked')),v=document.querySelector('input[name=veh]:checked'),vb=document.getElementById('vehBox'),m=document.getElementById('model');
+function hit(k){try{if(window.ym){ym(115022446,'reachGoal',k==='bar'||k==='go'?'calc':k);ym(115022446,'reachGoal','lead')}}catch(e){}try{var sel=[].slice.call(document.querySelectorAll('.opt input:checked')),v=document.querySelector('input[name=veh]:checked'),vb=document.getElementById('vehBox'),m=document.getElementById('model');
 var auto=[v&&vb&&!vb.hidden?v.dataset.label:'',m?m.value.trim():''].filter(Boolean).join(', ');
 var d={s:S,k:k,it:sel.map(function(b){return b.dataset.name}),sum:sel.reduce(function(a,b){return a+ +b.dataset.from},0),auto:auto,cur:'сум',l:document.documentElement.lang,r:SRC,h:location.hostname};
 if(navigator.sendBeacon)navigator.sendBeacon(E,JSON.stringify(d));else fetch(E,{method:'POST',body:JSON.stringify(d),keepalive:true,mode:'no-cors'})}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'',k='';
-if(a.id==='tgGo')k='go';else if(a.classList.contains('send'))k='calc';else if(a.id==='barSend')k=a.dataset.to?'bar':'';else if(h.indexOf('tel:')===0)k='call';else if(h.indexOf('t.me/')>-1)k='tg';
+if(a.id==='tgGo')k='go';else if(a.classList.contains('send'))k='calc';else if(a.id==='barSend')k=a.dataset.to?'bar':'';else if(h.indexOf('tel:')===0)k='call';else if(h.indexOf('t.me/')>-1)k='tg';else if(h.indexOf('instagram.com')>-1){try{window.ym&&ym(115022446,'reachGoal','ig')}catch(e){}}
 if(k)hit(k)},true)})();</script>
 </body>
 </html>
