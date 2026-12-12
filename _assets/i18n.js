@@ -2,7 +2,7 @@
 (function(){
 var me=document.currentScript,L2=(me&&me.getAttribute('data-l2'))||'uz',C=L2==='ky'?1:0;
 var T={
-'Полиуретановые плёнки Thomson и Corbins':['Thomson va Corbins poliuretan plyonkalari','Полиуретановые плёнки Thomson и Corbins'],
+'Полиуретановые плёнки Nar Premium, Thomson и Corbins':['Nar Premium, Thomson va Corbins poliuretan plyonkalari','Полиуретановые плёнки Nar Premium, Thomson и Corbins'],
 'Гарантия от 5 до 7 лет':['Kafolat 5 yildan 7 yilgacha','Гарантия от 5 до 7 лет'],
 'Зоны риска за 2 дня, весь кузов за 3 дня':['Xavfli zonalar 2 kunda, butun kuzov 3 kunda','Зоны риска за 2 дня, весь кузов за 3 дня'],
 'Полировка в 3–4 этапа, в зависимости от состояния кузова':['Polirovka kuzov holatiga qarab 3–4 bosqichda','Полировка в 3–4 этапа, в зависимости от состояния кузова'],
@@ -15,6 +15,13 @@ var T={
 '2–3 дня, в зависимости от состояния машины':['Mashina holatiga qarab 2–3 kun','2–3 дня, в зависимости от состояния машины'],
 'В отличие от обычной мойки, прорабатываем мелкие детали, чтобы машина была чистой везде':['Oddiy yuvishdan farqli ravishda mayda detallargacha ishlaymiz, mashina hamma joyda toza boʻladi','В отличие от обычной мойки, прорабатываем мелкие детали, чтобы машина была чистой везде'],
 'Материалы STP':['STP materiallari','Материалы STP'],
+'Бронь лобового стекла':['Old oynani himoya plyonkasi bilan qoplash','Бронь лобового стекла'],
+'Бронь панорамной крыши':['Panorama tomni himoya plyonkasi bilan qoplash','Бронь панорамной крыши'],
+'Лобовое стекло и панорама: специальная плёнка для стёкол, работа около 3 часов':['Old oyna va panorama: oynalar uchun maxsus plyonka, ish taxminan 3 soat','Лобовое стекло и панорама: специальная плёнка для стёкол, работа около 3 часов'],
+'Кузовные работы':['Kuzov ishlari','Кузовные работы'],
+'Удаление вмятин':['Pachoqlarni toʻgʻrilash','Удаление вмятин'],
+'Кузовная косметика: сколы, царапины':['Kuzov kosmetikasi: skollar va tirnalishlar','Кузовная косметика: сколы, царапины'],
+'Срок от нескольких часов до нескольких дней, зависит от состояния кузова':['Muddat bir necha soatdan bir necha kungacha, kuzov holatiga bogʻliq','Срок от нескольких часов до нескольких дней, зависит от состояния кузова'],
 'Полная шумоизоляция: двери и дверные карты, пол, потолок, торпеда':['Toʻliq shovqin izolyatsiyasi: eshiklar va eshik kartalari, pol, shift, torpeda','Полная шумоизоляция: двери и дверные карты, пол, потолок, торпеда'],
 'Полный пакет за 5 дней':['Toʻliq paket 5 kunda','Полный пакет за 5 дней'],
 'Какая гарантия?':['Qanday kafolat bor?','Какая гарантия?'],
