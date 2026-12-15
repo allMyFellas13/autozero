@@ -446,6 +446,7 @@ footer{border-top:1px solid var(--line)}
 .sfacts{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--mu);font-size:14px;margin:14px 0 22px}
 .sfacts a{color:var(--mu)}
 .scta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.scta.hrow{display:grid;grid-template-columns:1fr auto auto;gap:12px;max-width:460px}
 .spage section{padding:36px 0 0}
 .plist{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
 .plist li{border-bottom:1px solid var(--line)}
@@ -463,8 +464,8 @@ footer{border-top:1px solid var(--line)}
 .of-hint{font-size:13px;color:var(--mu);margin:0 0 16px}
 #ordSheet .sh-go{width:100%;justify-content:center;box-sizing:border-box}
 .ab{margin:12px 0 0;padding-left:20px}.ab li{margin:6px 0}
-.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
-.pg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.pgal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.pgal img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
 .slinks{display:grid;gap:8px;margin-top:14px}@media(min-width:760px){.slinks{grid-template-columns:repeat(3,1fr)}}
 .slinks a{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--card)}
 .slinks small{color:var(--mu);white-space:nowrap}
@@ -472,24 +473,93 @@ footer{border-top:1px solid var(--line)}
 .lng{font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px}
 .spage footer{padding:40px 0 24px;color:var(--mu)}
 </style>
+<style data-hero3>
+.i.ar{flex:none}
+.hrow{grid-template-columns:1fr auto auto;gap:12px}.hact{gap:12px;margin-top:0}
+.hrow .ib.big{width:58px;height:auto;align-self:stretch;border-radius:18px}.hrow .ib.big .i{width:24px;height:24px}
+.pg{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:12px 0 0;padding:11px 14px;border:1px solid var(--line);border-radius:18px;background:rgba(0,0,0,.4);color:var(--tx);font:inherit;font-size:15px;cursor:pointer;text-align:left;box-shadow:inset 0 1px 1px rgba(255,255,255,.06),inset 0 -8px 16px rgba(0,0,0,.25)}
+.proof{padding:14px 12px 12px;row-gap:0}.pf{justify-content:flex-start}.pf-n{min-height:32px}.pf small{margin-top:auto;padding-top:10px;font-size:15px;line-height:1.25;color:#b9bec6}.pf:nth-child(2) small{max-width:7.6em}.pf-s{margin-top:6px}.pf-s .star{width:13px;height:13px}
+.pg span{flex:1}.pg .i{width:22px;height:22px;flex:none;color:var(--ac)}.pg .i:last-child{width:18px;height:18px;color:var(--mu)}
+.proof{grid-template-columns:1fr 1fr}
+@media(max-width:759px){
+ .hero2>.proof.pd{display:grid;margin-top:0}
+ .hero2{gap:12px}
+ .first{min-height:100svh}
+ .hcon .ib{display:none}
+ .hero2{padding-bottom:16px}
+ .hbg2 img{top:184px;height:262px;object-fit:cover;object-position:50% 58%}
+ .hbg2::after{background:linear-gradient(180deg,#07080A 0,#07080A 186px,rgba(7,8,10,0) 250px,rgba(7,8,10,0) 372px,#07080A 448px)}
+ .pg{font-size:14px;gap:10px;padding:12px 12px}.pg span{white-space:nowrap}
+ .btn.big{padding:17px 22px}
+ .bar{display:none!important}body{padding-bottom:0}
+ .pf-n{min-height:34px;gap:6px}
+ .pf-s{margin-top:2px}
+ .hbg2 img{top:var(--imgt,170px);bottom:auto;height:var(--imgh,240px);object-fit:cover;object-position:50% 66%;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.03) 8%,rgba(0,0,0,.1) 16%,rgba(0,0,0,.22) 25%,rgba(0,0,0,.4) 35%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.82) 55%,rgba(0,0,0,.95) 65%,#000 74%,#000 86%,rgba(0,0,0,.55) 94%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.03) 8%,rgba(0,0,0,.1) 16%,rgba(0,0,0,.22) 25%,rgba(0,0,0,.4) 35%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.82) 55%,rgba(0,0,0,.95) 65%,#000 74%,#000 86%,rgba(0,0,0,.55) 94%,rgba(0,0,0,0) 100%)}
+ .hbg2::after{background:none}
+ header{position:relative;padding-bottom:14px}
+ header::after,.hline{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(226,231,238,.28) 14%,rgba(226,231,238,.28) 86%,transparent)}
+}
+.hspace{display:none}.hs-m{display:none}
+@media(max-width:759px){.hspace{display:block;flex:1;min-height:230px}.hero2>.hact{margin-top:0}
+ .hs-d{display:none}.hs-m{display:inline;font-size:18px;color:var(--mu)}
+ section{position:relative}
+ section::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(226,231,238,.28) 14%,rgba(226,231,238,.28) 86%,transparent)}}
+.bar{transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+body.bar-on .bar{transform:none}
+/* окна: плитка по центру, фон темнеет и размывается */
+.sheet.mid{width:min(440px,calc(100vw - 32px));margin:auto}
+.sheet.mid::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.sheet.mid .in{position:relative;border-radius:28px;border-bottom:0;max-height:calc(100svh - 32px);padding:26px 22px 22px}
+.dx{position:absolute;top:14px;right:14px;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:14px;background:transparent;color:var(--ac);cursor:pointer}
+.dx .i{width:20px;height:20px}
+.eb{margin:0 48px 6px 0;font-size:13px;letter-spacing:.06em;color:var(--mu)}
+.sheet.mid h3{margin:0 48px 12px 0;font-size:22px}
+.dp{margin:0 0 20px;color:var(--mu);font-size:15.5px;line-height:1.5}
+.fl{display:block;margin:0 0 8px;color:var(--ac);font-size:14px}.fl small{color:var(--mu);margin-left:6px}
+.fi{text-align:left;display:block;width:100%;box-sizing:border-box;margin:0 0 16px;padding:15px 16px;border:0;border-radius:16px;background:rgba(0,0,0,.45);color:var(--tx);font:inherit;font-size:16px;outline:0;box-shadow:inset 0 0 0 1px var(--line)}
+.fi:focus{box-shadow:inset 0 0 0 1px rgba(226,231,238,.4)}.fi[aria-invalid=true]{box-shadow:inset 0 0 0 1px #d9695f}
+textarea.fi{resize:none}
+.fmore{display:flex;justify-content:space-between;align-items:center;width:100%;margin:0 0 14px;padding:12px 8px;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:none;color:var(--ac);font:inherit;font-size:14.5px;cursor:pointer}
+.fmore .i{width:18px;height:18px;transition:transform .2s}.fmore[aria-expanded=true] .i{transform:rotate(45deg)}
+.fx{padding-top:4px}
+.fc{display:flex;gap:12px;align-items:flex-start;margin:0 0 16px;color:var(--mu);font-size:13.5px;line-height:1.4;cursor:pointer}
+.fc input{position:absolute;opacity:0;pointer-events:none}
+.fc i{flex:none;width:24px;height:24px;border-radius:8px;background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center}
+.fc input:checked+i::after{content:"";width:6px;height:11px;border:solid var(--tx);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.fc input:focus-visible+i{box-shadow:inset 0 0 0 1px var(--tx)}.fc.bad i{box-shadow:inset 0 0 0 1px #d9695f}
+.fe{margin:0 0 12px;color:#e58a80;font-size:14px}
+.fq{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.fq .btn{padding:14px 10px;font-size:15px;gap:8px}.fq .i{width:20px;height:20px}
+.sheet.mid .btn.big{width:100%;box-sizing:border-box}
+body:has(dialog[open]) {overflow:hidden}
+</style>
+<style data-calc2>
+.act{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;padding:14px 18px;border-radius:20px;text-align:left;text-decoration:none}
+.act b{display:block;font-family:inherit;font-size:16px;font-weight:600;color:inherit;background:none;-webkit-text-fill-color:currentColor}
+.act small{display:block;margin-top:2px;font-size:13.5px;font-weight:400;opacity:.7}
+.act[aria-disabled=true]{opacity:.45;pointer-events:none}
+.total{gap:10px}
+.mb{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--mu);text-decoration:none;font-size:15px}.mb b{color:var(--tx);font-weight:600}.mb .i{width:18px;height:18px}.mb:hover b{text-decoration:underline}
+.gs-f .gs-more{all:unset;display:block;text-align:center;padding:12px 4px 2px;color:var(--mu);font-size:15px;cursor:pointer}
+.gs-f .gs-more:hover{color:var(--tx)}
+</style>
 </head>
 <body class="spage">
 <div class="wrap">
 <header>
   <a class="logo" href="/">Auto Zero</a>
   <nav class="hnav"><a href="/#calc">Цены</a><a href="/#galSec">Работы</a><a href="/#reviews">Отзывы</a><a href="/#contacts">Контакты</a></nav>
-  <div class="hcon"><a class="lng" href="/uz/himchistka/" hreflang="uz">UZ</a><a class="hphone" href="tel:+998903977474">+998903977474</a><a class="ib" href="https://t.me/+998903977474" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i tgl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></div>
+  <div class="hcon"><a class="lng" href="/uz/himchistka/" hreflang="uz">UZ</a><a class="hphone" href="tel:+998903977474">+998903977474</a><a class="ib" href="https://t.me/+998903977474" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 3.9 3.6 10.7c-.6.2-.6 1 0 1.2l4.5 1.5 1.7 5.3c.2.6.9.7 1.3.3l2.4-2.3 4.4 3.2c.5.4 1.2.1 1.4-.5L22.6 5.2c.2-.8-.6-1.6-1.4-1.3z" fill="currentColor"/><path d="m9 13.4 8.6-5.9-6.1 7.1z" fill="#0b0c0e" stroke="none"/></svg></a></div>
 </header>
 <nav class="crumbs" aria-label="breadcrumb"><a href="/">Главная</a> / <span>Химчистка салона</span></nav>
 <h1>Химчистка салона <span class="city">Ташкент</span></h1>
 <p class="lead">Входит всё: салон, подкапотное пространство, ходовая часть и подкрылки. 2–3 дня, в зависимости от состояния машины.</p>
 <div class="sfacts"><a href="https://yandex.uz/maps/org/auto_zero/160981451535/reviews/" target="_blank" rel="noopener">4.8 в Яндекс Картах</a><span>Пн-Вс 10:00-22:00</span><span>Чиланзарский район, ул. Арнасай, 4А, Ташкент</span></div>
-<div class="scta"><a class="btn b1" href="https://t.me/+998903977474" target="_blank" rel="noopener"><svg class="i tgl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Написать в Telegram</a><a class="btn b2" href="tel:+998903977474"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Позвонить</a></div>
+<div class="scta hrow"><button type="button" class="btn b1 big" data-open="cSheet">Связаться<svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="ib big" href="https://t.me/+998903977474" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 3.9 3.6 10.7c-.6.2-.6 1 0 1.2l4.5 1.5 1.7 5.3c.2.6.9.7 1.3.3l2.4-2.3 4.4 3.2c.5.4 1.2.1 1.4-.5L22.6 5.2c.2-.8-.6-1.6-1.4-1.3z" fill="currentColor"/><path d="m9 13.4 8.6-5.9-6.1 7.1z" fill="#0b0c0e" stroke="none"/></svg></a><a class="ib big" href="tel:+998903977474" aria-label="Позвонить"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a></div>
 </div>
 
 <section><div class="wrap">
   <h2>Цены</h2>
-  <p class="ph">Нажмите на услугу, чтобы отправить расчёт в Telegram.</p>
+  <p class="ph">Нажмите на услугу, укажите авто и свяжитесь с нами в Telegram или закажите звонок.</p>
   <ul class="plist"><li><button type="button" class="prow" data-name="Химчистка салона" data-from="750000" data-label="Химчистка салона"><span>Химчистка салона</span><b>от 750 000 сум</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li></ul>
   <p class="note">Ориентировочные цены «от». Точная стоимость зависит от модели и состояния, пришлите марку в Telegram, мастер ответит.</p>
   <a class="tolink" href="/#calc">Рассчитать в калькуляторе →</a>
@@ -509,7 +579,7 @@ footer{border-top:1px solid var(--line)}
 
 <section><div class="wrap">
   <h2>Наши работы</h2>
-  <div class="pg"><img src="/img/7.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"><img src="/img/2.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"><img src="/img/4.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"></div>
+  <div class="pgal"><img src="/img/7.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"><img src="/img/2.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"><img src="/img/4.jpg" alt="Автомобиль в студии Auto Zero" width="720" height="960" loading="lazy" decoding="async"></div>
   <p class="note">Фото из студии Auto Zero.</p>
 </div></section>
 
@@ -531,49 +601,101 @@ footer{border-top:1px solid var(--line)}
   <p><a href="tel:+998903977474">+998903977474</a><br><a href="https://t.me/+998903977474" target="_blank" rel="noopener">Telegram</a><br><a href="https://www.instagram.com/Autozero_detailing" target="_blank" rel="noopener">Instagram</a></p>
 </div></section>
 
-<div class="wrap"><footer>© Auto Zero, Ташкент.</footer></div>
+<div class="wrap"><footer>© Auto Zero, Ташкент.<a class="mb" href="https://t.me/y1n_johny" target="_blank" rel="noopener">made by <b>y1n_johny</b><svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></footer></div>
 
-<nav class="bar"><a class="btn b2" href="tel:+998903977474"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Позвонить</a><a class="btn b1" href="https://t.me/+998903977474" target="_blank" rel="noopener"><svg class="i tgl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><span>Telegram</span></a></nav>
-<dialog class="sheet" id="ordSheet" aria-labelledby="ofT"><div class="in">
-<div id="ofStep1">
+<dialog class="sheet mid" id="ordSheet" aria-labelledby="ofT"><div class="in">
+  <button type="button" class="dx" data-close aria-label="Закрыть"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p class="eb">Выбранная услуга</p>
   <h3 id="ofT"></h3>
   <div class="of-price" id="ofPrice"></div>
-  <label class="of-lbl" for="ofModel">Марка и модель</label>
-  <input class="model" id="ofModel" placeholder="Например, Toyota Camry 70" autocomplete="off" enterkeyhint="send">
-  <p class="of-hint">Укажите авто, мы скопируем расчёт, останется вставить его в чат.</p>
-  <button type="button" class="btn b1 sh-go" id="ofSend"><svg class="i tgl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Отправить в Telegram</button>
-  <div class="sh-row"><button type="button" class="sh-link" data-close>Закрыть</button></div>
-</div>
-<div id="ofStep2" hidden>
-  <div class="sh-head"><span class="sh-ok"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg></span><div><h3 id="ofT2">Расчёт скопирован</h3><p class="sh-sub" id="ofSub">Осталось вставить его в чат и отправить.</p></div></div>
-  <ol class="sh-steps"><li>Откройте чат кнопкой ниже</li><li id="ofPaste">Нажмите на поле сообщения и выберите «Вставить»</li><li>Отправьте, мастер ответит с точной ценой</li></ol>
-  <div class="sh-msg" id="ofMsg"></div>
-  <a class="btn b1 sh-go" id="ofGo" href="https://t.me/+998903977474" target="_blank" rel="noopener"><svg class="i tgl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Открыть чат в Telegram</a>
-  <div class="sh-row"><button type="button" class="sh-link" id="ofCopy">Скопировать ещё раз</button><button type="button" class="sh-link" data-close>Закрыть</button></div>
-</div>
+  <label class="fl" for="ofModel">Марка и модель</label>
+  <input class="fi" id="ofModel" placeholder="Например, Toyota Camry 70" autocomplete="off">
+  <a class="btn b2 act act-tg" id="ofTg" href="https://t.me/qobil7474" target="_blank" rel="noopener"><span><b>Написать в Telegram</b><small>Сразу откроется чат</small></span><svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <button type="button" class="btn b1 act act-cb"><span><b>Перезвоните мне</b><small>Менеджер свяжется с вами</small></span><svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  <button type="button" class="gs-more" data-close>Закрыть</button>
 </div></dialog>
+<style>#ordSheet .act{margin-top:10px}#ordSheet .gs-more{all:unset;display:block;text-align:center;padding:14px 4px 0;color:var(--mu);font-size:15px;cursor:pointer;width:100%}</style>
 <script>(function(){
-var S={"copied":"Расчёт скопирован","copyIt":"Скопируйте расчёт","left":"Осталось вставить его в чат и отправить.","sel":"Выделите текст ниже и скопируйте, затем вставьте в чат.","again":"Скопировать ещё раз","done":"Скопировано","fail":"Не удалось скопировать","paste":"Нажмите на поле сообщения и выберите «Вставить»","pasteKey":"Вставьте текст в поле сообщения:"},sh=document.getElementById('ordSheet'),$=function(i){return document.getElementById(i)},cur=null,msg='';
+var TGU="https://t.me/qobil7474",sh=document.getElementById('ordSheet'),$=function(i){return document.getElementById(i)},cur=null;
 if(!sh||!sh.showModal)return;
 function fmt(n){return 'от '+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' сум'}
-function legacy(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}
-function copy(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(function(){return true},function(){return legacy(t)});return Promise.resolve(legacy(t))}
-function state(ok){$('ofT2').textContent=ok?S.copied:S.copyIt;$('ofSub').textContent=ok?S.left:S.sel}
-if(!matchMedia('(pointer: coarse)').matches)$('ofPaste').textContent=S.pasteKey+' '+(/Mac|iPhone|iPad/.test(navigator.platform)?'Cmd':'Ctrl')+'+V';
+function upd(){var m=$('ofModel').value.trim(),price=fmt(cur.dataset.from);
+  var msg='Здравствуйте, пишу вам с сайта «Автозеро».'+(m?'\nАвто: '+m:'')+'\nУслуга: '+cur.dataset.name+'\nНа сайте: '+price;
+  $('ofTg').href=TGU+'?text='+encodeURIComponent(msg);window.AZCTX={auto:m,note:'Услуга: '+cur.dataset.name+'. На сайте: '+price}}
 document.addEventListener('click',function(e){var b=e.target.closest('.prow');if(!b)return;cur=b;
-  $('ofT').textContent=b.dataset.label;$('ofPrice').textContent=b.querySelector('b').textContent;
-  $('ofStep1').hidden=false;$('ofStep2').hidden=true;sh.showModal();
-  if(!matchMedia('(pointer: coarse)').matches)$('ofModel').focus()});
-function send(){var m=$('ofModel').value.trim();
-  msg='Здравствуйте! Хочу узнать точную стоимость.'+(m?'\nАвто: '+m:'')+'\nУслуга: '+cur.dataset.name+'\nНа сайте: '+fmt(cur.dataset.from);
-  $('ofMsg').textContent=msg;state(true);$('ofCopy').textContent=S.again;$('ofCopy').classList.remove('done');
-  copy(msg).then(state);$('ofStep1').hidden=true;$('ofStep2').hidden=false}
-$('ofSend').addEventListener('click',send);
-$('ofModel').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
-$('ofCopy').addEventListener('click',function(){var c=this;copy(msg).then(function(ok){state(ok);c.textContent=ok?S.done:S.fail;c.classList.toggle('done',ok)})});
-$('ofGo').addEventListener('click',function(){setTimeout(function(){sh.close()},300)});
-sh.addEventListener('click',function(e){if(e.target===sh||e.target.closest('[data-close]'))sh.close()});
+  $('ofT').textContent=b.dataset.label;$('ofPrice').textContent=b.querySelector('b').textContent;upd();sh.showModal()});
+$('ofModel').addEventListener('input',function(){if(cur)upd()});
+$('ofTg').addEventListener('click',function(){setTimeout(function(){sh.close()},300)});
+sh.addEventListener('click',function(e){if(e.target===sh)sh.close()});
 })();</script>
+<dialog class="sheet mid" id="gSheet" aria-labelledby="gT"><div class="in">
+  <button type="button" class="dx" data-close aria-label="Закрыть"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p class="eb">AUTO ZERO</p>
+  <h3 id="gT">Гарантия на работы и материалы</h3>
+  <p class="dp">Да, на работы и материалы. Условия зависят от услуги. Обсудим их до начала работ.</p>
+  <button type="button" class="btn b1 big" data-open="cSheet">Уточнить условия<svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div></dialog>
+<dialog class="sheet mid" id="cSheet" aria-labelledby="cT"><div class="in">
+  <button type="button" class="dx" data-close aria-label="Закрыть"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="lead" novalidate>
+    <h3 id="cT">Запись в студию</h3>
+    <p class="dp">Менеджер уточнит детали, проконсультирует по услугам и согласует удобное время визита</p>
+    <label class="fl" for="lPh">Телефон</label>
+    <input class="fi" id="lPh" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " maxlength="17">
+    <label class="fl" for="lNm">Имя (необязательно)</label>
+    <input class="fi" id="lNm" name="name" autocomplete="given-name" placeholder="Ваше имя" maxlength="60">
+    <button type="button" class="fmore" id="lMore" aria-expanded="false"><span>Добавить подробности</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <div class="fx" id="lExtra" hidden>
+      <label class="fl" for="lAu">Автомобиль <small>необязательно</small></label>
+      <input class="fi" id="lAu" name="auto" placeholder="Марка и модель" maxlength="80">
+      <label class="fl" for="lTx">Описание задачи <small>необязательно</small></label>
+      <textarea class="fi" id="lTx" name="note" rows="4" maxlength="400"></textarea>
+    </div>
+    <label class="fc"><input type="checkbox" id="lOk"><i></i><span>Даю согласие на обработку персональных данных для ответа на заявку.</span></label>
+    <p class="fe" id="lErr" role="alert" hidden></p>
+    <button type="submit" class="btn b1 big" id="lGo">Отправить заявку<svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="fq"><a class="btn b2" href="https://t.me/+998903977474" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 3.9 3.6 10.7c-.6.2-.6 1 0 1.2l4.5 1.5 1.7 5.3c.2.6.9.7 1.3.3l2.4-2.3 4.4 3.2c.5.4 1.2.1 1.4-.5L22.6 5.2c.2-.8-.6-1.6-1.4-1.3z" fill="currentColor"/><path d="m9 13.4 8.6-5.9-6.1 7.1z" fill="#0b0c0e" stroke="none"/></svg>Telegram</a><a class="btn b2" href="tel:+998903977474"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Позвонить</a></div>
+  </form>
+  <div class="fdone" id="lDone" hidden>
+    <h3>Заявка отправлена</h3>
+    <p class="dp">Менеджер свяжется с вами в ближайшее время. Если срочно, позвоните или напишите в Telegram.</p>
+    <button type="button" class="btn b1 big" data-close>Закрыть<svg class="i ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</div></dialog>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},g=$('gSheet'),c=$('cSheet');if(!g||!c||!g.showModal)return;
+function open(d){if(!d.open)d.showModal()}
+document.addEventListener('click',function(e){var o=e.target.closest&&e.target.closest('[data-open]');
+ if(o){e.preventDefault();var t=$(o.getAttribute('data-open'));[g,c].forEach(function(d){if(d!==t&&d.open)d.close()});if(t===c){$('lead').hidden=false;$('lDone').hidden=true;mode('form')}open(t);return}
+ var cb=e.target.closest&&e.target.closest('.act-cb');
+ if(cb){e.preventDefault();var gx=document.querySelector('.grp.open .gs-x');if(gx)gx.click();[].forEach.call(document.querySelectorAll('dialog[open]'),function(d){if(d!==c)d.close()});$('lead').hidden=false;$('lDone').hidden=true;mode('cb');open(c);return}
+ if(e.target.closest&&e.target.closest('[data-close]')){var d=e.target.closest('dialog');if(d)d.close();return}
+ if(e.target===g||e.target===c)e.target.close()});
+function mode(m){c.dataset.mode=m;var cb=m==='cb';$('lMore').hidden=cb;if(cb)$('lExtra').hidden=true;$('cT').textContent=cb?'Перезвоните мне':'Запись в студию';c.querySelector('.dp').textContent=cb?'Оставьте номер, менеджер свяжется с вами':'Менеджер уточнит детали, проконсультирует по услугам и согласует удобное время визита'}
+var ph=$('lPh');
+function fmt(v){var d=v.replace(/\D/g,'');if(d.indexOf('998')===0)d=d.slice(3);d=d.slice(0,9);
+ var r='+998';if(d.length)r+=' '+d.slice(0,2);if(d.length>2)r+=' '+d.slice(2,5);if(d.length>5)r+=' '+d.slice(5,7);if(d.length>7)r+=' '+d.slice(7,9);return d.length?r:'+998 '}
+ph.addEventListener('input',function(){ph.value=fmt(ph.value);ph.removeAttribute('aria-invalid')});
+ph.addEventListener('focus',function(){if(!ph.value)ph.value='+998 '});
+var more=$('lMore'),ex=$('lExtra');more.addEventListener('click',function(){var o=ex.hidden;ex.hidden=!o;more.setAttribute('aria-expanded',o)});
+var err=$('lErr'),ok=$('lOk');
+ok.addEventListener('change',function(){ok.closest('.fc').classList.remove('bad');err.hidden=true});
+$('lead').addEventListener('submit',function(e){e.preventDefault();
+ var digits=ph.value.replace(/\D/g,'').slice(3);
+ if(digits.length<9){ph.setAttribute('aria-invalid','true');err.textContent='Введите номер полностью: +998 XX XXX XX XX';err.hidden=false;ph.focus();return}
+ if(!ok.checked){ok.closest('.fc').classList.add('bad');err.textContent='Нужно согласие на обработку персональных данных';err.hidden=false;return}
+ err.hidden=true;
+ var d={s:'uz-auto-zero',k:'lead',ph:ph.value,nm:$('lNm').value.trim(),auto:c.dataset.mode==='cb'?((window.AZCTX||{}).auto||''):$('lAu').value.trim(),note:c.dataset.mode==='cb'?((window.AZCTX||{}).note||''):$('lTx').value.trim(),l:document.documentElement.lang,h:location.hostname};
+ try{var r=sessionStorage.getItem('src');if(r)d.r=r}catch(x){}
+ try{window.ym&&(ym(115022446,'reachGoal','form'),ym(115022446,'reachGoal','lead'))}catch(x){}
+ try{if(navigator.sendBeacon)navigator.sendBeacon('https://sitepanel.sitepanel-kz.workers.dev/hit',JSON.stringify(d));else fetch('https://sitepanel.sitepanel-kz.workers.dev/hit',{method:'POST',body:JSON.stringify(d),keepalive:true,mode:'no-cors'})}catch(x){}
+ $('lead').hidden=true;$('lDone').hidden=false});
+var f=document.querySelector('.first');
+if(f){function fit(){var sp=document.querySelector('.hspace');if(!sp||innerWidth>759)return;var fr=f.getBoundingClientRect(),r=sp.getBoundingClientRect();f.style.setProperty('--imgt',Math.round(r.top-fr.top-90)+'px');f.style.setProperty('--imgh',Math.round(r.height+90)+'px')}
+fit();addEventListener('resize',fit);addEventListener('load',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)}
+})();
+</script>
 <script>
 (function(){if(!('IntersectionObserver' in window)){[].forEach.call(document.querySelectorAll('h2,.htx h1,.gt'),function(e){e.classList.add('lit')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('lit');io.unobserve(e.target)}})},{threshold:.6});
