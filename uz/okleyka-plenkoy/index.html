@@ -494,7 +494,7 @@ footer{border-top:1px solid var(--line)}
  .bar{display:none!important}body{padding-bottom:0}
  .pf-n{min-height:34px;gap:6px}
  .pf-s{margin-top:2px}
- .hbg2 img{top:var(--imgt,170px);bottom:auto;height:var(--imgh,240px);object-fit:cover;object-position:50% 66%;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.03) 8%,rgba(0,0,0,.1) 16%,rgba(0,0,0,.22) 25%,rgba(0,0,0,.4) 35%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.82) 55%,rgba(0,0,0,.95) 65%,#000 74%,#000 86%,rgba(0,0,0,.55) 94%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.03) 8%,rgba(0,0,0,.1) 16%,rgba(0,0,0,.22) 25%,rgba(0,0,0,.4) 35%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.82) 55%,rgba(0,0,0,.95) 65%,#000 74%,#000 86%,rgba(0,0,0,.55) 94%,rgba(0,0,0,0) 100%)}
+ .hbg2 img{top:var(--imgt,170px);bottom:auto;height:var(--imgh,240px);object-fit:cover;object-position:50% var(--imgy,-200px);-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.05) 7%,rgba(0,0,0,.18) 14%,rgba(0,0,0,.42) 21%,rgba(0,0,0,.72) 28%,rgba(0,0,0,.93) 35%,#000 42%,#000 94%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.05) 7%,rgba(0,0,0,.18) 14%,rgba(0,0,0,.42) 21%,rgba(0,0,0,.72) 28%,rgba(0,0,0,.93) 35%,#000 42%,#000 94%,rgba(0,0,0,0) 100%)}
  .hbg2::after{background:none}
  header{position:relative;padding-bottom:14px}
  header::after,.hline{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(226,231,238,.28) 14%,rgba(226,231,238,.28) 86%,transparent)}
@@ -692,8 +692,11 @@ $('lead').addEventListener('submit',function(e){e.preventDefault();
  try{if(navigator.sendBeacon)navigator.sendBeacon('https://sitepanel.sitepanel-kz.workers.dev/hit',JSON.stringify(d));else fetch('https://sitepanel.sitepanel-kz.workers.dev/hit',{method:'POST',body:JSON.stringify(d),keepalive:true,mode:'no-cors'})}catch(x){}
  $('lead').hidden=true;$('lDone').hidden=false});
 var f=document.querySelector('.first');
-if(f){function fit(){var sp=document.querySelector('.hspace');if(!sp||innerWidth>759)return;var fr=f.getBoundingClientRect(),r=sp.getBoundingClientRect();f.style.setProperty('--imgt',Math.round(r.top-fr.top-90)+'px');f.style.setProperty('--imgh',Math.round(r.height+90)+'px')}
-fit();addEventListener('resize',fit);addEventListener('load',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)}
+if(f){function fit(){var sp=document.querySelector('.hspace');if(!sp||innerWidth>759)return;var fr=f.getBoundingClientRect(),r=sp.getBoundingClientRect(),im=f.querySelector('.hbg2 img'),h=Math.round(r.height+70),w=fr.width,nw=im.naturalWidth||1200,nh=im.naturalHeight||2150,k=Math.max(w/nw,h/nh),H=nh*k;
+f.style.setProperty('--imgt',Math.round(r.top-fr.top-70)+'px');f.style.setProperty('--imgh',h+'px');
+/* низ машины (73,5% высоты кадра) всегда на 22px выше нижнего края фото, то есть выше кнопки */
+f.style.setProperty('--imgy',Math.round(Math.min(0,h-22-0.735*H))+'px')}
+fit();addEventListener('resize',fit);addEventListener('load',fit);var _im=f.querySelector('.hbg2 img');if(_im&&!_im.complete)_im.addEventListener('load',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)}
 })();
 </script>
 <script>
